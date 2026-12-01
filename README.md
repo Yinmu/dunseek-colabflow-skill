@@ -6,6 +6,10 @@
 
 > 特别适合想零门槛做出第一条片子的新手入门；熟手也可以直接复用它的云端音画混压与按唯一会话名用完即焚架构。
 
+## 实拍流程与成片动态预览
+
+![Dunseek ColabFlow 实拍流程与成片动态预览](assets/colabflow-promo-preview.gif)
+
 ## 适合谁 / 不适合谁
 
 - **适合**：已有 Google AI Pro（及以上）订阅，想用订阅自带的 Flow 积分与 Colab 算力做出角色前后一致、带自然中文配音和中文字幕的短视频创作者、自媒体作者与 AI 新手。
@@ -122,11 +126,12 @@
 dunseek-colabflow-skill/
 ├── SKILL.md                    # 完整执行流程、交付要求与验收清单
 ├── README.md                   # 图文宣传册、安装来源、接入步骤、权限与数据边界说明
-├── assets/                     # 宣传册高清配图（均 < 500KB 且已脱敏）
+├── assets/                     # 宣传册配图（JPG 均 < 500KB、GIF < 2MB，且均已脱敏）
 │   ├── 01-hero-banner.jpg
 │   ├── 02-case-astronaut-cat.jpg
 │   ├── 03-workflow-and-cost.jpg
-│   └── 04-case-midnight-cafe.jpg
+│   ├── 04-case-midnight-cafe.jpg
+│   └── colabflow-promo-preview.gif
 ├── LICENSE                     # MIT 协议
 ├── agents/openai.yaml          # Codex / Antigravity 元数据
 └── scripts/
